@@ -8,7 +8,7 @@
 
 A Redis client with typed command wrappers, cached computations and invalidation by tag.
 
-[Documentation](https://raxos.dev/cache/) | [Packagist](https://packagist.org/packages/raxos/cache) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/cache/) | [Packagist](https://packagist.org/packages/raxos/cache) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - String, hash, list, set, sorted-set, bitmap, scripting and pub/sub commands.
 - Tagged entries that can be invalidated together without scanning the keyspace.
@@ -53,13 +53,13 @@ This example needs a running Redis server. TTLs are expressed in seconds. The pr
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=cache
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
